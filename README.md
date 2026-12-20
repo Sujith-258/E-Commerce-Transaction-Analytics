@@ -77,6 +77,28 @@ E-Commerce-Transaction-Analytics/
 11. Repeat customer analysis
 12. Business insights and recommendations
 
+
+## Project Visualizations
+
+### Monthly Sales Revenue Trend
+![Monthly Revenue](visualization/monthly_sales_revenue_trend.png)
+
+### Top 10 Best-Selling Products
+![Best Selling Products](visualization/top_10_best_selling_products.png)
+
+### Top 10 Revenue-Generating Products
+![Top Revenue Products](visualization/top_10_revenue_generating_products.png)
+
+### Customer Segmentation
+![Customer Segmentation](visualization/customer_segmentation_distribution.png)
+
+### Revenue by Weekday
+![Weekday Revenue](visualization/revenue_by_weekday.png)
+
+### Revenue by Hour
+![Hourly Revenue](visualization/revenue_by_hour.png)
+
+
 ## Key Findings
 
 - Total filtered sales revenue: **£20.48 million**
